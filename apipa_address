@@ -1,0 +1,8 @@
+to find if the host has taken APIPA address
+type ipconfig on the cmd prompt of windows system
+the ip address will start with 169.254-> then you know that host has teken the apipa address. 
+that means the DHCP server was down or offline so it did not assign the ip address automatically. 
+you should release and renew the ip address in this case. 
+type ipconfig /release and ipconfig /renew in administrator mode of the cmd prompt in windows. 
+ipconfig /flushdns	Clears the DNS resolver cache, apply this command also if required. 
+Then your issue will be resolved. 
